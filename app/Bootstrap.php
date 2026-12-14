@@ -8,7 +8,6 @@ use Nette\Bootstrap\Configurator;
 
 use function dirname;
 use function getenv;
-use function putenv;
 use function umask;
 
 class Bootstrap
@@ -19,8 +18,6 @@ class Bootstrap
 
         $logDir  = __DIR__ . '/../log';
         $tempDir = dirname(__DIR__) . '/temp';
-
-        putenv('TMPDIR=' . $tempDir);
 
         $configurator = new Configurator();
 
